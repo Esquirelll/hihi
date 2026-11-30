@@ -14,14 +14,14 @@ canvas:active{cursor:grabbing}
 .scan{position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
 .cap{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 24px);text-align:center;opacity:0;transition:opacity 1.6s ease;pointer-events:none;text-shadow:0 0 14px #ff7ab8}
 .cap b{display:block;font-weight:400;font-size:20px;letter-spacing:.22em}
-.cap small{display:block;margin-top:8px;font-size:10px;opacity:.55;letter-spacing:.12em}
+.cap span{display:block;margin-top:8px;font-size:15px;letter-spacing:.14em;opacity:.9}
 .cap.on{opacity:1}
 </style>
 </head>
 <body>
 <canvas id="c"></canvas>
 <div class="scan"></div>
-<div class="cap" id="cap"><b></b></div>
+<div class="cap" id="cap"><b></b><span>happy 7th motmot!</span></div>
 <script>
 const MESSAGE = "i love you";
 const cap = document.getElementById("cap"); cap.querySelector("b").textContent = MESSAGE;
